@@ -318,7 +318,7 @@
       "name": "codex-security",
       "description": "Codex Security workflows for security scans, analysis, and investigation.",
       "source": "./plugins/codex-security",
-      "version": "0.1.32",
+      "version": "0.1.33",
       "author": {
         "name": "OpenAI"
       },
