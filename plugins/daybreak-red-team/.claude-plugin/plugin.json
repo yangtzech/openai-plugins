@@ -1,0 +1,11 @@
+{
+  "name": "daybreak-red-team",
+  "version": "0.1.12",
+  "description": "Approved access required. Run authorized security assessments and review findings with Daybreak Red Team.",
+  "author": {
+    "name": "OpenAI"
+  },
+  "repository": "https://github.com/openai/plugins",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

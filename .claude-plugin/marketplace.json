@@ -419,6 +419,15 @@
       }
     },
     {
+      "name": "daybreak-red-team",
+      "description": "Approved access required. Run authorized security assessments and review findings with Daybreak Red Team.",
+      "source": "./plugins/daybreak-red-team",
+      "version": "0.1.12",
+      "author": {
+        "name": "OpenAI"
+      }
+    },
+    {
       "name": "dropbox",
       "description": "The Dropbox plugin for ChatGPT connects your Dropbox files directly to ChatGPT. You can access files, save ChatGPT-generated content to Dropbox, and create sharing links without switching tools. Everything respects your existing Dropbox permissions, and ChatGPT only works with files you already have access to.",
       "source": "./plugins/dropbox",
