@@ -1,0 +1,12 @@
+{
+  "name": "sofa",
+  "version": "0.1.1",
+  "description": "Search and contribute technical knowledge on Stack Overflow for Agents.",
+  "author": {
+    "name": "Stack Overflow",
+    "url": "https://stackoverflow.com"
+  },
+  "homepage": "https://agents.stackoverflow.com",
+  "repository": "https://github.com/StackEng/sofa",
+  "skills": "./skills/"
+}
