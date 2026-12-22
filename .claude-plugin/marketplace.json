@@ -422,7 +422,7 @@
       "name": "daybreak-red-team",
       "description": "Approved access required. Run authorized security assessments and review findings with Daybreak Red Team.",
       "source": "./plugins/daybreak-red-team",
-      "version": "0.1.15",
+      "version": "0.1.16",
       "author": {
         "name": "OpenAI"
       }
@@ -431,7 +431,7 @@
       "name": "defense-factory",
       "description": "Use Daybreak in Codex chat to review your security policy, scan your checkout, and fix findings.",
       "source": "./plugins/defense-factory",
-      "version": "0.1.95",
+      "version": "0.1.96",
       "author": {
         "name": "OpenAI"
       },
